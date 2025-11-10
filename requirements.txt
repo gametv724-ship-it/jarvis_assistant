@@ -1,6 +1,10 @@
 # Jarvis Voice Assistant - Dependencies
 # Compatible with Python 3.10 - 3.14
 
+# Build Tools (Required for Python 3.12+ compatibility)
+setuptools>=65.5.0
+wheel>=0.38.0
+
 # Speech Recognition
 SpeechRecognition>=3.10.0
 vosk>=0.3.45
@@ -16,7 +20,7 @@ psutil>=5.9.0
 pygetwindow>=0.0.9
 pywin32>=311; platform_system=="Windows"
 
-# Audio Processing
+# Audio Processing (pygame 2.5.0+ required for Python 3.12+)
 pygame>=2.5.0
 sounddevice>=0.4.6
 soundfile>=0.12.0
