@@ -1,0 +1,29 @@
+# Jarvis Voice Assistant - Dependencies
+# Compatible with Python 3.10 - 3.14
+
+# Speech Recognition
+SpeechRecognition>=3.10.0
+vosk>=0.3.45
+pydub>=0.25.1
+
+# Text-to-Speech
+edge-tts>=6.1.0
+gTTS>=2.5.0
+
+# System Control
+pyautogui>=0.9.50
+psutil>=5.9.0
+pygetwindow>=0.0.9
+pywin32>=311; platform_system=="Windows"
+
+# Audio Processing
+pygame>=2.5.0
+sounddevice>=0.4.6
+soundfile>=0.12.0
+
+# Utilities
+requests>=2.31.0
+colorama>=0.4.6
+
+# Logging
+loguru>=0.7.0

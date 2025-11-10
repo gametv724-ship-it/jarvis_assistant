@@ -1,0 +1,73 @@
+# Jarvis Voice Assistant - Installation Guide
+
+## Quick Start (3 simple steps)
+
+### Method 1: Automatic (Recommended)
+1. Double-click **start.bat**
+2. Wait for installation (first time only)
+3. Done! Jarvis will launch automatically
+
+### Method 2: Manual (if start.bat doesn't work)
+1. Double-click **install.bat** - installs dependencies
+2. Double-click **run.bat** - launches Jarvis
+3. Done!
+
+### Method 3: Command Line
+```bash
+# Install
+python -m venv venv
+venv\Scripts\activate
+pip install -r requirements.txt
+
+# Run
+python gui.py
+```
+
+## Requirements
+- Windows 10/11
+- Python 3.10 or higher
+- Microphone
+
+## Files
+- **start.bat** - automatic install and run
+- **install.bat** - install dependencies only
+- **run.bat** - quick launch after installation
+- **gui.py** - GUI version
+- **main.py** - console version
+
+## Troubleshooting
+
+### Problem: "Python is not installed"
+**Solution:** Download Python from python.org and check "Add to PATH"
+
+### Problem: "pip is not recognized"
+**Solution:** Reinstall Python with "Add to PATH" option
+
+### Problem: Encoding errors in .bat files
+**Solution:** All .bat files now use only English (no Russian characters)
+
+### Problem: Dependencies fail to install
+**Solution:** 
+```bash
+python -m pip install --upgrade pip
+pip install -r requirements.txt
+```
+
+## Usage
+1. Launch the application
+2. Click "Start" button
+3. Say "Jarvis" to activate
+4. Speak your command after the response
+
+## Commands Examples
+- "Jarvis, what time is it?"
+- "Jarvis, open Discord"
+- "Jarvis, play music"
+- "Jarvis, search for weather"
+
+## Support
+Check README.md for full documentation.
+
+---
+Version: 1.0.0
+Created with Claude AI

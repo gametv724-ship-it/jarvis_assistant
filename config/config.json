@@ -1,0 +1,76 @@
+{
+    "general": {
+        "language": "ru-RU",
+        "assistant_name": "Джарвис",
+        "hotword": "джарвис",
+        "log_level": "INFO",
+        "auto_start": false
+    },
+    "speech_recognition": {
+        "engine": "vosk",
+        "model_path": "models/vosk-model-small-ru-0.22",
+        "energy_threshold": 4000,
+        "pause_threshold": 0.8,
+        "timeout": 5,
+        "phrase_time_limit": 10
+    },
+    "text_to_speech": {
+        "engine": "edge-tts",
+        "voice": "ru-RU-DmitryNeural",
+        "rate": "+0%",
+        "volume": "+0%",
+        "pitch": "+0Hz"
+    },
+    "hotword_detection": {
+        "enabled": true,
+        "sensitivity": 0.5,
+        "model_file": "models/jarvis_ru.ppn"
+    },
+    "applications": {
+        "yandex_music": {
+            "enabled": true,
+            "exe_path": "C:\\Users\\%USERNAME%\\AppData\\Local\\Programs\\YandexMusic\\Яндекс Музыка.exe",
+            "web_url": "https://music.yandex.ru",
+            "process_name": "Яндекс Музыка.exe"
+        },
+        "steam": {
+            "enabled": true,
+            "exe_path": "C:\\Program Files (x86)\\Steam\\steam.exe",
+            "process_name": "steam.exe"
+        },
+        "discord": {
+            "enabled": true,
+            "exe_path": "C:\\Users\\%USERNAME%\\AppData\\Local\\Discord\\Update.exe",
+            "process_name": "Discord.exe"
+        }
+    },
+    "custom_commands": [],
+    "responses": {
+        "greeting": [
+            "На связи, сэр.",
+            "Слушаю вас, сэр.",
+            "К вашим услугам.",
+            "Готов выполнить команду."
+        ],
+        "error": [
+            "Простите, не расслышал команду.",
+            "Не могу распознать команду, сэр.",
+            "Повторите, пожалуйста."
+        ],
+        "success": [
+            "Выполнено.",
+            "Разумеется, сэр.",
+            "Слушаюсь.",
+            "Команда выполнена."
+        ],
+        "app_launch": [
+            "Запускаю {app}, сэр.",
+            "Открываю {app}.",
+            "Слушаюсь. Запускаю {app}."
+        ],
+        "app_close": [
+            "Закрываю {app}.",
+            "Выход из {app}, сэр."
+        ]
+    }
+}
