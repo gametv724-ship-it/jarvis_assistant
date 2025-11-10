@@ -140,6 +140,30 @@ jarvis_assistant/
 
 ## 🔧 Решение проблем
 
+### ⚠️ Ошибка pygame с Python 3.12+ (distutils)
+
+Если вы видите ошибку `ModuleNotFoundError: No module named 'distutils.msvccompiler'`:
+
+**Быстрое решение:**
+```bash
+fix-install.bat
+```
+
+Этот скрипт автоматически исправит проблему с distutils.
+
+**Или вручную:**
+```bash
+venv\Scripts\activate
+pip install --upgrade setuptools wheel
+pip cache purge
+pip install --no-cache-dir pygame>=2.5.0
+pip install --no-cache-dir -r requirements.txt
+```
+
+📖 **Подробности:** См. [TROUBLESHOOTING.md](TROUBLESHOOTING.md) для детального объяснения и альтернативных решений.
+
+---
+
 ### Ассистент не слышит
 1. Проверьте микрофон в Windows
 2. Увеличьте громкость микрофона
@@ -154,6 +178,9 @@ jarvis_assistant/
 1. Проверьте пути в config.json
 2. Запустите от имени администратора
 3. Убедитесь, что приложения установлены
+
+### Другие проблемы
+См. [TROUBLESHOOTING.md](TROUBLESHOOTING.md) для полного руководства по устранению проблем
 
 ## 📦 Создание .exe
 
